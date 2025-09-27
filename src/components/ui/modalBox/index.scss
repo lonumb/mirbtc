@@ -1,0 +1,11 @@
+.modalBoxModule{
+    max-height: calc(100vh - 48px);
+
+    .modal_close{
+        max-height: 48px;
+        right: 24px;
+        top: 0px;
+        bottom: 0;
+        margin: auto;
+    }
+}

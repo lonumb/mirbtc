@@ -1,0 +1,5 @@
+/* Tailwind 样式层 */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import "tailwindcss";
